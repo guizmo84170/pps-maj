@@ -1,0 +1,340 @@
+{
+ "format": 1,
+ "app": "ppsexplorer",
+ "family": "V4",
+ "version": "4.0.1 V4",
+ "min_launcher": 1,
+ "date": "2026-12-21",
+ "notes": "PPS Explorer 4.0.1 V4",
+ "bundle": {
+  "file": "bundle-4.0.1.txt",
+  "size": 553181,
+  "sha256": "43cd97c6d30405c003eda9325d8c6bf32740d0a8b04963bb2d3903aa56e55935"
+ },
+ "files": [
+  {
+   "name": "BatteryAlert.qml",
+   "o": 0,
+   "n": 1761,
+   "sha256": "ca91150b441b2cd53a9989d17aa87dfea27445a4fdd8adb5112453245952fb31"
+  },
+  {
+   "name": "BatteryPage.qml",
+   "o": 1761,
+   "n": 16127,
+   "sha256": "930d8f5b6dedb4b028c4ae21bd96fead1eb3889cf83a409a355711a4b4273f35"
+  },
+  {
+   "name": "BlackClip.qml",
+   "o": 17888,
+   "n": 2244,
+   "sha256": "318daaefd8b28d5c7a79be5a507a1fef2e77d1599a36a85a48224176fd564344"
+  },
+  {
+   "name": "Btn.qml",
+   "o": 20132,
+   "n": 772,
+   "sha256": "aa636d80a847ac570940ebe68f6e71c0d522eebdac44caebb7ff91b405c03b84"
+  },
+  {
+   "name": "CabinTouch.qml",
+   "o": 20904,
+   "n": 5166,
+   "sha256": "0e0c9bf447cf8e7ba3289f69ea33aca28e54449a525b1f62606f47cbdd0ff425"
+  },
+  {
+   "name": "Chrono.qml",
+   "o": 26070,
+   "n": 14246,
+   "sha256": "6fb212e07f960412eeb01bee7fd94d4a5adca8396992f7203c4473d3c7defffc"
+  },
+  {
+   "name": "ClimBtn.qml",
+   "o": 40316,
+   "n": 1534,
+   "sha256": "8944e4f2d36e17d6652189844decd856ec2bd55ef47bbb15a1474857dfdd108f"
+  },
+  {
+   "name": "ClimatePage.qml",
+   "o": 41850,
+   "n": 25143,
+   "sha256": "463e77c79733ee4074231c26923366804e23af9719ad8165a16614d43954a8ad"
+  },
+  {
+   "name": "ClockSaver.qml",
+   "o": 66993,
+   "n": 5907,
+   "sha256": "c085ce61ab17661a559956b8567fdd12f0e6128f8a278c557211025149009092"
+  },
+  {
+   "name": "CodeLock.qml",
+   "o": 72900,
+   "n": 4850,
+   "sha256": "5cc191e1ce7ba26eb1e841b8a521c0f468d9ce3c71e93df24b817e5cea17ccc9"
+  },
+  {
+   "name": "ConsoPage.qml",
+   "o": 77750,
+   "n": 8230,
+   "sha256": "3968b318916e005db9c0a4d5d934de48038f8f2e89b490e904a08e1d45e10c52"
+  },
+  {
+   "name": "EngineTab.qml",
+   "o": 85980,
+   "n": 771,
+   "sha256": "60ab47de3cb068129470dd6f5977517891dccb37e06c209d302bb9b1fd9a7c1a"
+  },
+  {
+   "name": "EventsPage.qml",
+   "o": 86751,
+   "n": 4628,
+   "sha256": "faae14b060793b6b143fd92c001c014670931c3830588cdadf588e53b7a1a36c"
+  },
+  {
+   "name": "ExplorerPage.qml",
+   "o": 91379,
+   "n": 8813,
+   "sha256": "960f9874e671a4a368263e9b18d5c32b17824bdfc0bc50cc8443d48acb28e74a"
+  },
+  {
+   "name": "FileIO.js",
+   "o": 100192,
+   "n": 26636,
+   "sha256": "67ba91f169dec1549a3151113cc5236f072e85153710a7efbe5b49e1f9df7c04"
+  },
+  {
+   "name": "FuelAlert.qml",
+   "o": 126828,
+   "n": 2325,
+   "sha256": "0126b84ccfdbb06115a49762f7a747705dd0ecea9b2c6ad3f214088efb4ce61c"
+  },
+  {
+   "name": "License.js",
+   "o": 129153,
+   "n": 11938,
+   "sha256": "457fa0a8e41a4e849e201d2e413e6a5ca6fe5ceaec13ec1622cf0f02ec9bc457"
+  },
+  {
+   "name": "MajFete.qml",
+   "o": 141091,
+   "n": 3834,
+   "sha256": "09ceb387302079f5ebae4ef90df84732ba2221f368b8017dae8bc359270adcaf"
+  },
+  {
+   "name": "MajPage.qml",
+   "o": 144925,
+   "n": 11180,
+   "sha256": "430941ac2e6a25da55d26d895359f2b5ba078fc9222e54ef63fbf1b47d56ea73"
+  },
+  {
+   "name": "Medal.qml",
+   "o": 156105,
+   "n": 1918,
+   "sha256": "00f4515f12198a865e65753299054db090e1c85eb99ae39287587b95663eed96"
+  },
+  {
+   "name": "Nacl.js",
+   "o": 158023,
+   "n": 62035,
+   "sha256": "1264a893d6dbeee86b014178bad2dc88600042e2ea0a4c7df2f34bfffd06c971"
+  },
+  {
+   "name": "NsArcFx.qml",
+   "o": 220058,
+   "n": 6008,
+   "sha256": "b99536b980868f366268b70876bc2e67a1341e14046f3abdef209352f7331727"
+  },
+  {
+   "name": "NsBar.qml",
+   "o": 226066,
+   "n": 2536,
+   "sha256": "d88ba87654d7c90931d57ac3217701b2a7d71c2c6e57a8bc677571c6f7fb17a9"
+  },
+  {
+   "name": "NsCanvas.qml",
+   "o": 228602,
+   "n": 966,
+   "sha256": "5060e64739c8812a574a419b2be9580ea81e1426cad561f5ee323ea610e75963"
+  },
+  {
+   "name": "NsCare.qml",
+   "o": 229568,
+   "n": 9049,
+   "sha256": "f3ca629df551115b04c98cf7129e1b33abe6a90e0ceb541652d039a5e778fbf6"
+  },
+  {
+   "name": "NsCarousel.qml",
+   "o": 238617,
+   "n": 8356,
+   "sha256": "d447e22cd1331f22e91f22c9f3f928aa0517351bfb595842993cbfe886b3a2b4"
+  },
+  {
+   "name": "NsDash.qml",
+   "o": 246973,
+   "n": 9467,
+   "sha256": "3dc357776abac9b601ca23a1801bb70dcc844f89ec09f08c574ce11111a4adc4"
+  },
+  {
+   "name": "NsData.qml",
+   "o": 256440,
+   "n": 11338,
+   "sha256": "7e6d0b34d6934b56b909986918bb92351580eead5c71c79351e9be1bb1dc868a"
+  },
+  {
+   "name": "NsDraw.js",
+   "o": 267778,
+   "n": 8828,
+   "sha256": "74fe780b3764b36444dc598d0dffee7ca806dc2cfd21a4793eb4d619d72414d6"
+  },
+  {
+   "name": "NsDrive.qml",
+   "o": 276606,
+   "n": 11215,
+   "sha256": "94025a1b746fefda021bb06420d2f18ba78724a47a8c46626447cb24a6eebf57"
+  },
+  {
+   "name": "NsMix.qml",
+   "o": 287821,
+   "n": 10441,
+   "sha256": "2dc039a74bd5e174f0d1df0de2430af7f4da49d6bcbbe52b4cc6a3949c26f18a"
+  },
+  {
+   "name": "NsPal.qml",
+   "o": 298262,
+   "n": 1847,
+   "sha256": "c86fe34d9f9625627221314eec150d36e9ab9986914bf41ae6861508b55f10cc"
+  },
+  {
+   "name": "NsPower.qml",
+   "o": 300109,
+   "n": 11557,
+   "sha256": "b5efd28de957e96c0a633075de91fe5a83b368874738ef526e7ea34582f979b8"
+  },
+  {
+   "name": "NsT.qml",
+   "o": 311666,
+   "n": 393,
+   "sha256": "095c82257e8e834f4f9c484be5399cb0765851adc34f261c1a7437a96cc0de2c"
+  },
+  {
+   "name": "NsThermal.qml",
+   "o": 312059,
+   "n": 11526,
+   "sha256": "d7cb860912861207c00a7d5df307aa3dd7e21aae8d27a2e1c029e3e3a9eef953"
+  },
+  {
+   "name": "NsTires.qml",
+   "o": 323585,
+   "n": 8047,
+   "sha256": "923d38c06916983e0bd6fc1ad2429b56d3fbceb2baa64554a725499bab2afe29"
+  },
+  {
+   "name": "NsVU.qml",
+   "o": 331632,
+   "n": 1024,
+   "sha256": "fa4db905afbc329a12009c3ec94c8d4404d3bc88133c138c95a02f7edabe2ef5"
+  },
+  {
+   "name": "NsVeh1.qml",
+   "o": 332656,
+   "n": 24728,
+   "sha256": "8b55b4cb2c13b49bd6c983c688a15260fe0ff0cdc465c1856481c6b2d1ed72c6"
+  },
+  {
+   "name": "NsVeh2.qml",
+   "o": 357384,
+   "n": 9122,
+   "sha256": "f6b2a43b94411a7ce97b5ea85eeec6151402889fe9d5c3760e8b3de7e0cb7ddb"
+  },
+  {
+   "name": "ObdSensorsPage.qml",
+   "o": 366506,
+   "n": 7539,
+   "sha256": "1b692ddb923a91c466664becc6451eb00ad1ba1354d75514a64a1451319e6811"
+  },
+  {
+   "name": "PPSApp.qml",
+   "o": 374045,
+   "n": 75253,
+   "sha256": "9c19c2749067c43748bdcb36d2667925e55eb50b6eba33690ae698fbd36449fa"
+  },
+  {
+   "name": "Padlock.qml",
+   "o": 449298,
+   "n": 873,
+   "sha256": "5792eb48034805adedd6bcccadb4c632b3d9654e0ffd59fe6c51fa8661aea0be"
+  },
+  {
+   "name": "SceneChip.qml",
+   "o": 450171,
+   "n": 1184,
+   "sha256": "22cab538ed8ca2f0f9662317c5f5ef18b3cf41d3e43a0cf4cae2ab971a10baeb"
+  },
+  {
+   "name": "SettingsPage.qml",
+   "o": 451355,
+   "n": 43679,
+   "sha256": "6a572c9e6d9c6f68b147f479278975a3723e744c332955c04418bc9a37062473"
+  },
+  {
+   "name": "Slideshow.qml",
+   "o": 495034,
+   "n": 5375,
+   "sha256": "f6ead42ad2e53d99c7da80648ee0ef6bebe4361cda7606fc83ffaebc6853ff7f"
+  },
+  {
+   "name": "TabBtn.qml",
+   "o": 500409,
+   "n": 1582,
+   "sha256": "75bcca42d79a6dc2b4203eaf8ad648ccee13587fcdeae6758b0da41738b05fe9"
+  },
+  {
+   "name": "ToolsPage.qml",
+   "o": 501991,
+   "n": 1769,
+   "sha256": "c044e93ed1a3c0fd14247792209243ff89e2f78e6dc07e810fbab450d743cae5"
+  },
+  {
+   "name": "TripsConsoPage.qml",
+   "o": 503760,
+   "n": 3102,
+   "sha256": "523f494fc3e65db245031926f723f6098c2a4be8940fa214ba866f72efdafef6"
+  },
+  {
+   "name": "TripsPage.qml",
+   "o": 506862,
+   "n": 11706,
+   "sha256": "3d81a9e8f9306b843a60c5b274f91d1d7bef9b602a49d4c283c9795b0d3ee4bf"
+  },
+  {
+   "name": "Trophies.js",
+   "o": 518568,
+   "n": 13911,
+   "sha256": "51991f34f17023e74d2ce0ad3d25cbd8cb219637afa5bc72fae31b1c7cb31f86"
+  },
+  {
+   "name": "TrophyEngine.qml",
+   "o": 532479,
+   "n": 9590,
+   "sha256": "527d445745767b7ca9b5551d76a9cd1dc52e4bce7347f2055f44e9cfb4facc0a"
+  },
+  {
+   "name": "TrophyPage.qml",
+   "o": 542069,
+   "n": 6820,
+   "sha256": "6270c64b135a8714c19ff2ab78bcdc378e8aa3cbac8ee9e861d0866827791eec"
+  },
+  {
+   "name": "TrophyToast.qml",
+   "o": 548889,
+   "n": 3878,
+   "sha256": "1ecadb3a2f740d759136a666df1135f81324948dbda41dadbc41a4b3408dda61"
+  },
+  {
+   "name": "VehicleTab.qml",
+   "o": 552767,
+   "n": 414,
+   "sha256": "0fd8b04c81f8e0b051ca73ee1db90b8672770e97701b280a675aa248dd1ea3bc"
+  }
+ ]
+}
