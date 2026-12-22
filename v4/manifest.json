@@ -2,14 +2,14 @@
  "format": 1,
  "app": "ppsexplorer",
  "family": "V4",
- "version": "4.0.4 V4",
+ "version": "4.0.6 V4",
  "min_launcher": 1,
- "date": "2026-12-21",
- "notes": "PPS Explorer 4.0.4 V4",
+ "date": "2026-12-22",
+ "notes": "Test 4.0.6",
  "bundle": {
-  "file": "bundle-4.0.4.txt",
+  "file": "bundle-4.0.6.txt",
   "size": 562080,
-  "sha256": "f32d1ceea05c053372299767b336e5a2a067d0249f113e71539a2d16b36b709a"
+  "sha256": "e8689c70bbf136f03a8f2aaa8709c6223bd77aa3ea761703945e21654b10d670"
  },
  "files": [
   {
@@ -256,7 +256,7 @@
    "name": "PPSApp.qml",
    "o": 379249,
    "n": 78519,
-   "sha256": "8475d38e4bd672ec78ffed281ce317e46b19c8d3ecddb256fd2158de1c2054a7"
+   "sha256": "080eb88cf3d6f02458a303d0a7e3de63371e598a98731dc00bdf743a187cda49"
   },
   {
    "name": "Padlock.qml",
